@@ -1,4 +1,4 @@
-# Hệ Thống Quản Lý Siêu Thị Mini (MiniSupermarket) - Buổi 1
+# Hệ Thống Quản Lý Siêu Thị Mini (MiniSupermarket)
 
 ## Thông tin sinh viên
 - **Họ và tên:** Trần Minh Chiến
@@ -6,13 +6,12 @@
 - **Lớp:** CCQ2411E
 - **Môn học:** Lập trình Ứng dụng .NET Core
 
-## Nội dung đã hoàn thành
-1. **MiniSupermarket.API:** Backend ASP.NET Core Web API cung cấp đầy đủ các API RESTful (GET, GET theo ID, Tìm kiếm, POST, PUT, DELETE) lưu trữ In-Memory cho 2 phân hệ:
-   - Quản lý Danh mục nhóm hàng (`/api/categories`)
-   - Quản lý Khách hàng thân thiết (`/api/customers` - có kiểm tra trùng số điện thoại)
-2. **MiniSupermarket.WinForms:** Ứng dụng Desktop Windows Forms kết nối đồng bộ dữ liệu với Web API thông qua `HttpClient`.
+## Tiến độ thực hành qua các buổi
+- [x] **Buổi 1:** Xây dựng RESTful Web API (In-Memory) & WinForms Client cho phân hệ Danh mục (`Categories`) và Khách hàng (`Customers`).
+- [x] **Buổi 2:** Tích hợp xác thực JWT (`AuthController`), phân quyền `[Authorize]` và màn hình đăng nhập `FormLogin`.
+- [ ] **Buổi 3:** Tích hợp cơ sở dữ liệu SQL Server & Entity Framework Core Code-First.
 
-## Hướng dẫn chạy chương trình
+## Hướng dẫn chạy dự án
 1. Mở file `Mini-SuperMarket-TranMinhChien.sln` bằng Visual Studio.
 2. Cấu hình **Multiple startup projects** cho cả `MiniSupermarket.API` và `MiniSupermarket.WinForms` ở trạng thái **Start**.
-3. Nhấn **F5** để khởi chạy đồng thời Swagger UI và 2 cửa sổ giao diện WinForms.
+3. Nhấn **F5** để khởi chạy đồng thời Swagger UI và ứng dụng WinForms.
